@@ -30,6 +30,8 @@
 
 A luxury e-commerce application built with Claude Code and PostgreSQL! Claude Code manages your codebase using CLAUDE.md project rules, Plan Mode for safe database migrations, and sandboxed permissions for security. Features a high-end luxury design system, custom reusable Skills, and parallel subagents tailored for developers who want to master real AI orchestration.
 
+**[Live Demo:] https://shopaholic-store.vercel.app**
+
 ---
 
 ## <a name="tech-stack">⚙️ Tech Stack</a>
